@@ -1,45 +1,41 @@
-Date: 2026-12-02
+Date: 2026-12-03
 Fetching news...
-Topic: science | Stories found: 5
+Topic: sports | Stories found: 5
 
---- Story 1/5: 'Gnarly' storm causes flash flooding and rescues across southern California ---
+--- Story 1/5: Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game ---
 Gemini status: 200
-Title: Southern California Hit By Extreme Storm And Flash Flooding
-Slug: southern-california-storm-flash-flooding
-Pushing draft: 2026-12-02-southern-california-storm-flash-flooding.md
+Title: Pochettino's Nightmare Start at Old Trafford
+Slug: pochettinos-nightmare-start-at-old-trifford
+Pushing draft: 2026-12-03-pochettinos-nightmare-start-at-old-trifford.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-02-southern-california-storm-flash-flooding.md
+GitHub push failed for: 2026-12-03-pochettinos-nightmare-start-at-old-trifford.md
 
---- Story 2/5: England's waste mountains are growing. Why are they so hard to stop? ---
+--- Story 2/5: Change of striker but same story as lack of killer instinct hurts Arsenal ---
 Gemini status: 200
-Title: England's Growing Waste Mountains: Why Fly-Tipping is Hard to Stop
-Slug: englands-growing-waste-mountains-fly-tipping
-Pushing draft: 2026-12-02-englands-growing-waste-mountains-fly-tipping.md
+Title: Arsenal's Draw Dilemma: Same Old Story as Killer Instinct Goes Missing
+Slug: arsenals-draw-dilemma-same-old-story
+Pushing draft: 2026-12-03-arsenals-draw-dilemma-same-old-story.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-02-englands-growing-waste-mountains-fly-tipping.md
+GitHub push failed for: 2026-12-03-arsenals-draw-dilemma-same-old-story.md
 
---- Story 3/5: Watch: Storm brings torrential rain and flash flooding to southern California ---
+--- Story 3/5: 'Not sustainable' - does rugby union have a long-haul travel problem? ---
 Gemini status: 200
-Title: Southern California Hit Hard By Massive Downpour
-Slug: southern-california-storm-flash-flooding
-Pushing draft: 2026-12-02-southern-california-storm-flash-flooding.md
+Title: Rugby's Frequent Flyer Dilemma: Is Long-Haul Travel Ruining the Game?
+Slug: rugbys-frequent-flyer-dilemma
+Pushing draft: 2026-12-03-rugbys-frequent-flyer-dilemma.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-02-southern-california-storm-flash-flooding.md
+GitHub push failed for: 2026-12-03-rugbys-frequent-flyer-dilemma.md
 
---- Story 4/5: I was rescued by boat but heavy rain ruined my car ---
+--- Story 4/5: Heavyweight great Louis given posthumous pardon by Trump ---
 Gemini status: 200
-Title: Trapped in Rising Waters: One Man's Wild Monday Rescue
-Slug: trapped-in-rising-waters-one-mans-wild-monday-rescue
-Pushing draft: 2026-12-02-trapped-in-rising-waters-one-mans-wild-monday-rescue.md
+Title: Justice Finally Served: President Trump Grants Posthumous Pardon to Boxing Legend Joe Louis
+Slug: justice-finally-served-president-trump-grants-posthumous-pardon-to-boxing-legend-joe-louis
+Pushing draft: 2026-12-03-justice-finally-served-president-trump-grants-posthumous-pardon-to-boxing-legend-joe-louis.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-02-trapped-in-rising-waters-one-mans-wild-monday-rescue.md
+GitHub push failed for: 2026-12-03-justice-finally-served-president-trump-grants-posthumous-pardon-to-boxing-legend-joe-louis.md
 
---- Story 5/5: Shoppers and staff rescued from flooded retail park ---
+--- Story 5/5: O'Sullivan into UK quarter-finals but 'two months ago would have given up' ---
 Gemini status: 200
-Title: High Tides and High Drama: Shoppers Rescued from Kilmarnock Retail Park
-Slug: shoppers-rescued-from-flooded-retail-park-kilmarnock
-Pushing draft: 2026-12-02-shoppers-rescued-from-flooded-retail-park-kilmarnock.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-02-shoppers-rescued-from-flooded-retail-park-kilmarnock.md
+Error on story 5: Unterminated string starting at: line 4 column 14 (char 148)
 
 Done! All 5 stories processed.
