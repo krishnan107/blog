@@ -1,41 +1,41 @@
-Date: 2026-12-03
+Date: 2026-12-05
 Fetching news...
-Topic: sports | Stories found: 5
+Topic: technology | Stories found: 5
 
---- Story 1/5: Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game ---
+--- Story 1/5: Keep AI under human control or risk extinction, Anthropic investor warns ---
 Gemini status: 200
-Title: Pochettino's Nightmare Start at Old Trafford
-Slug: pochettinos-nightmare-start-at-old-trifford
-Pushing draft: 2026-12-03-pochettinos-nightmare-start-at-old-trifford.md
+Error on story 1: Unterminated string starting at: line 1 column 135 (char 134)
+
+--- Story 2/5: Anthropic investor warns of 'human extinction' threat from AI ---
+Gemini status: 200
+Title: Should We Panic Yet? An Anthropic Investor Sounds the Alarm on AI
+Slug: anthropic-investor-warns-human-extinction-threat-ai
+Pushing draft: 2026-12-05-anthropic-investor-warns-human-extinction-threat-ai.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-03-pochettinos-nightmare-start-at-old-trifford.md
+GitHub push failed for: 2026-12-05-anthropic-investor-warns-human-extinction-threat-ai.md
 
---- Story 2/5: Change of striker but same story as lack of killer instinct hurts Arsenal ---
+--- Story 3/5: Meet the face behind a viral AI chatbot ---
 Gemini status: 200
-Title: Arsenal's Draw Dilemma: Same Old Story as Killer Instinct Goes Missing
-Slug: arsenals-draw-dilemma-same-old-story
-Pushing draft: 2026-12-03-arsenals-draw-dilemma-same-old-story.md
+Title: Meet the Face Behind the Viral AI Chatbot Taking Over the Internet
+Slug: meet-the-face-behind-the-viral-ai-chatbot
+Pushing draft: 2026-12-05-meet-the-face-behind-the-viral-ai-chatbot.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-03-arsenals-draw-dilemma-same-old-story.md
+GitHub push failed for: 2026-12-05-meet-the-face-behind-the-viral-ai-chatbot.md
 
---- Story 3/5: 'Not sustainable' - does rugby union have a long-haul travel problem? ---
+--- Story 4/5: The biggest revelations of Jensen Huang's week in Washington ---
 Gemini status: 200
-Title: Rugby's Frequent Flyer Dilemma: Is Long-Haul Travel Ruining the Game?
-Slug: rugbys-frequent-flyer-dilemma
-Pushing draft: 2026-12-03-rugbys-frequent-flyer-dilemma.md
+Title: Inside Jensen Huang's High-Stakes Week in Washington
+Slug: jensen-huang-week-in-washington
+Pushing draft: 2026-12-05-jensen-huang-week-in-washington.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-03-rugbys-frequent-flyer-dilemma.md
+GitHub push failed for: 2026-12-05-jensen-huang-week-in-washington.md
 
---- Story 4/5: Heavyweight great Louis given posthumous pardon by Trump ---
+--- Story 5/5: Nvidia shares tumble and US markets slide on ongoing AI concerns ---
 Gemini status: 200
-Title: Justice Finally Served: President Trump Grants Posthumous Pardon to Boxing Legend Joe Louis
-Slug: justice-finally-served-president-trump-grants-posthumous-pardon-to-boxing-legend-joe-louis
-Pushing draft: 2026-12-03-justice-finally-served-president-trump-grants-posthumous-pardon-to-boxing-legend-joe-louis.md
+Title: Why Nvidia and the Tech Market Are Taking a Hit Today
+Slug: nvidia-shares-tumble-us-markets-slide-ai-concerns
+Pushing draft: 2026-12-05-nvidia-shares-tumble-us-markets-slide-ai-concerns.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-03-justice-finally-served-president-trump-grants-posthumous-pardon-to-boxing-legend-joe-louis.md
-
---- Story 5/5: O'Sullivan into UK quarter-finals but 'two months ago would have given up' ---
-Gemini status: 200
-Error on story 5: Unterminated string starting at: line 4 column 14 (char 148)
+GitHub push failed for: 2026-12-05-nvidia-shares-tumble-us-markets-slide-ai-concerns.md
 
 Done! All 5 stories processed.
