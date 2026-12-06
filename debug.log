@@ -1,41 +1,45 @@
-Date: 2026-12-05
+Date: 2026-12-06
 Fetching news...
-Topic: technology | Stories found: 5
+Topic: science | Stories found: 5
 
---- Story 1/5: Keep AI under human control or risk extinction, Anthropic investor warns ---
+--- Story 1/5: Five celestial events to look out for this winter ---
 Gemini status: 200
-Error on story 1: Unterminated string starting at: line 1 column 135 (char 134)
-
---- Story 2/5: Anthropic investor warns of 'human extinction' threat from AI ---
-Gemini status: 200
-Title: Should We Panic Yet? An Anthropic Investor Sounds the Alarm on AI
-Slug: anthropic-investor-warns-human-extinction-threat-ai
-Pushing draft: 2026-12-05-anthropic-investor-warns-human-extinction-threat-ai.md
+Title: Stargazing Season: Five Celestial Events to Watch This Winter
+Slug: stargazing-season-five-celestial-events-to-watch-this-winter
+Pushing draft: 2026-12-06-stargazing-season-five-celestial-events-to-watch-this-winter.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-05-anthropic-investor-warns-human-extinction-threat-ai.md
+GitHub push failed for: 2026-12-06-stargazing-season-five-celestial-events-to-watch-this-winter.md
 
---- Story 3/5: Meet the face behind a viral AI chatbot ---
+--- Story 2/5: Meet the goats soft-launching Scottish-grown cashmere ---
 Gemini status: 200
-Title: Meet the Face Behind the Viral AI Chatbot Taking Over the Internet
-Slug: meet-the-face-behind-the-viral-ai-chatbot
-Pushing draft: 2026-12-05-meet-the-face-behind-the-viral-ai-chatbot.md
+Title: Cashmere is Coming Home: Meet the Scottish Goats Soft-Launching a Luxury Revolution
+Slug: meet-the-goats-soft-launching-scottish-grown-cashmere
+Pushing draft: 2026-12-06-meet-the-goats-soft-launching-scottish-grown-cashmere.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-05-meet-the-face-behind-the-viral-ai-chatbot.md
+GitHub push failed for: 2026-12-06-meet-the-goats-soft-launching-scottish-grown-cashmere.md
 
---- Story 4/5: The biggest revelations of Jensen Huang's week in Washington ---
+--- Story 3/5: 'An extraordinary year' for UK weather ---
 Gemini status: 200
-Title: Inside Jensen Huang's High-Stakes Week in Washington
-Slug: jensen-huang-week-in-washington
-Pushing draft: 2026-12-05-jensen-huang-week-in-washington.md
+Title: Looking Back at an Extraordinary Year for UK Weather
+Slug: extraordinary-year-uk-weather-2026
+Pushing draft: 2026-12-06-extraordinary-year-uk-weather-2026.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-05-jensen-huang-week-in-washington.md
+GitHub push failed for: 2026-12-06-extraordinary-year-uk-weather-2026.md
 
---- Story 5/5: Nvidia shares tumble and US markets slide on ongoing AI concerns ---
+--- Story 4/5: From floods to wildfires, how El Niño is driving severe weather around the world ---
 Gemini status: 200
-Title: Why Nvidia and the Tech Market Are Taking a Hit Today
-Slug: nvidia-shares-tumble-us-markets-slide-ai-concerns
-Pushing draft: 2026-12-05-nvidia-shares-tumble-us-markets-slide-ai-concerns.md
+Title: Wild Weather Ahead: How El Niño is Shaking Up the Global Forecast
+Slug: wild-weather-ahead-how-el-nino-is-shaking-up-the-global-forecast
+Pushing draft: 2026-12-06-wild-weather-ahead-how-el-nino-is-shaking-up-the-global-forecast.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-05-nvidia-shares-tumble-us-markets-slide-ai-concerns.md
+GitHub push failed for: 2026-12-06-wild-weather-ahead-how-el-nino-is-shaking-up-the-global-forecast.md
+
+--- Story 5/5: Two people and dog rescued from fast moving floodwaters in Arizona ---
+Gemini status: 200
+Title: Arizona Firefighters Pull Driver, Passenger and Dog From Rushing Floodwaters
+Slug: arizona-flood-rescue-dog-saved
+Pushing draft: 2026-12-06-arizona-flood-rescue-dog-saved.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-06-arizona-flood-rescue-dog-saved.md
 
 Done! All 5 stories processed.
