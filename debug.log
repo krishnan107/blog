@@ -1,45 +1,37 @@
-Date: 2026-12-06
+Date: 2026-12-08
 Fetching news...
-Topic: science | Stories found: 5
+Topic: technology | Stories found: 5
 
---- Story 1/5: Five celestial events to look out for this winter ---
+--- Story 1/5: World on borrowed time with AI safety, Microsoft warns ---
 Gemini status: 200
-Title: Stargazing Season: Five Celestial Events to Watch This Winter
-Slug: stargazing-season-five-celestial-events-to-watch-this-winter
-Pushing draft: 2026-12-06-stargazing-season-five-celestial-events-to-watch-this-winter.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-06-stargazing-season-five-celestial-events-to-watch-this-winter.md
+Error on story 1: Unterminated string starting at: line 4 column 14 (char 157)
 
---- Story 2/5: Meet the goats soft-launching Scottish-grown cashmere ---
+--- Story 2/5: Social media ban will be 'emergency brake' for online harm to children, government says ---
 Gemini status: 200
-Title: Cashmere is Coming Home: Meet the Scottish Goats Soft-Launching a Luxury Revolution
-Slug: meet-the-goats-soft-launching-scottish-grown-cashmere
-Pushing draft: 2026-12-06-meet-the-goats-soft-launching-scottish-grown-cashmere.md
+Title: The Big Scroll Pause: What the New Under-16 Social Media Ban Means for Everyone
+Slug: social-media-ban-under-16-may-2026
+Pushing draft: 2026-12-08-social-media-ban-under-16-may-2026.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-06-meet-the-goats-soft-launching-scottish-grown-cashmere.md
+GitHub push failed for: 2026-12-08-social-media-ban-under-16-may-2026.md
 
---- Story 3/5: 'An extraordinary year' for UK weather ---
+--- Story 3/5: Retail giant Woolworths and Australia Post hit by suspected cyber-attacks ---
 Gemini status: 200
-Title: Looking Back at an Extraordinary Year for UK Weather
-Slug: extraordinary-year-uk-weather-2026
-Pushing draft: 2026-12-06-extraordinary-year-uk-weather-2026.md
+Title: Another Massive Cyber Attack Hits Woolworths and Australia Post
+Slug: woolworths-australia-post-cyber-attack-december-2026
+Pushing draft: 2026-12-08-woolworths-australia-post-cyber-attack-december-2026.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-06-extraordinary-year-uk-weather-2026.md
+GitHub push failed for: 2026-12-08-woolworths-australia-post-cyber-attack-december-2026.md
 
---- Story 4/5: From floods to wildfires, how El Niño is driving severe weather around the world ---
+--- Story 4/5: Nvidia made 'non-public' agreement with China, top lawyer tells Congress ---
 Gemini status: 200
-Title: Wild Weather Ahead: How El Niño is Shaking Up the Global Forecast
-Slug: wild-weather-ahead-how-el-nino-is-shaking-up-the-global-forecast
-Pushing draft: 2026-12-06-wild-weather-ahead-how-el-nino-is-shaking-up-the-global-forecast.md
+Title: Nvidia Under Fire: The Secret China Agreement Explained
+Slug: nvidia-secret-china-agreement-explained
+Pushing draft: 2026-12-08-nvidia-secret-china-agreement-explained.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-06-wild-weather-ahead-how-el-nino-is-shaking-up-the-global-forecast.md
+GitHub push failed for: 2026-12-08-nvidia-secret-china-agreement-explained.md
 
---- Story 5/5: Two people and dog rescued from fast moving floodwaters in Arizona ---
+--- Story 5/5: Seven key questions about the UK's social media ban for under-16s ---
 Gemini status: 200
-Title: Arizona Firefighters Pull Driver, Passenger and Dog From Rushing Floodwaters
-Slug: arizona-flood-rescue-dog-saved
-Pushing draft: 2026-12-06-arizona-flood-rescue-dog-saved.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-06-arizona-flood-rescue-dog-saved.md
+Error on story 5: Unterminated string starting at: line 1 column 141 (char 140)
 
 Done! All 5 stories processed.
