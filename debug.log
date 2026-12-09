@@ -1,37 +1,41 @@
-Date: 2026-12-08
+Date: 2026-12-09
 Fetching news...
-Topic: technology | Stories found: 5
+Topic: science | Stories found: 5
 
---- Story 1/5: World on borrowed time with AI safety, Microsoft warns ---
+--- Story 1/5: Elephant grave offers rare glimpse into life of early humans ---
 Gemini status: 200
-Error on story 1: Unterminated string starting at: line 4 column 14 (char 157)
-
---- Story 2/5: Social media ban will be 'emergency brake' for online harm to children, government says ---
-Gemini status: 200
-Title: The Big Scroll Pause: What the New Under-16 Social Media Ban Means for Everyone
-Slug: social-media-ban-under-16-may-2026
-Pushing draft: 2026-12-08-social-media-ban-under-16-may-2026.md
+Title: Uncovering Ancient History: What a Giant Elephant Teaches Us About Early Humans
+Slug: elephant-grave-early-humans
+Pushing draft: 2026-12-09-elephant-grave-early-humans.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-08-social-media-ban-under-16-may-2026.md
+GitHub push failed for: 2026-12-09-elephant-grave-early-humans.md
 
---- Story 3/5: Retail giant Woolworths and Australia Post hit by suspected cyber-attacks ---
+--- Story 2/5: Tiny footprints lead to new nests of the elusive dormouse ---
 Gemini status: 200
-Title: Another Massive Cyber Attack Hits Woolworths and Australia Post
-Slug: woolworths-australia-post-cyber-attack-december-2026
-Pushing draft: 2026-12-08-woolworths-australia-post-cyber-attack-december-2026.md
+Title: Tiny Footprints Lead to the Discovery of Elusive Gower Dormice
+Slug: tiny-footprints-lead-to-new-nests-of-the-elusive-dormouse
+Pushing draft: 2026-12-09-tiny-footprints-lead-to-new-nests-of-the-elusive-dormouse.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-08-woolworths-australia-post-cyber-attack-december-2026.md
+GitHub push failed for: 2026-12-09-tiny-footprints-lead-to-new-nests-of-the-elusive-dormouse.md
 
---- Story 4/5: Nvidia made 'non-public' agreement with China, top lawyer tells Congress ---
+--- Story 3/5: Scotland's climate risk outpacing preparedness, advisors warn ---
 Gemini status: 200
-Title: Nvidia Under Fire: The Secret China Agreement Explained
-Slug: nvidia-secret-china-agreement-explained
-Pushing draft: 2026-12-08-nvidia-secret-china-agreement-explained.md
+Title: Scotland is Falling Behind in the Race Against Climate Change
+Slug: scotland-climate-risk-outpacing-preparedness
+Pushing draft: 2026-12-09-scotland-climate-risk-outpacing-preparedness.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-08-nvidia-secret-china-agreement-explained.md
+GitHub push failed for: 2026-12-09-scotland-climate-risk-outpacing-preparedness.md
 
---- Story 5/5: Seven key questions about the UK's social media ban for under-16s ---
+--- Story 4/5: E.coli levels cast doubt on River Thames super sewer's clean-up claims ---
 Gemini status: 200
-Error on story 5: Unterminated string starting at: line 1 column 141 (char 140)
+Title: Can We Really Swim in the Thames Yet?
+Slug: thames-super-sewer-ecoli-doubts
+Pushing draft: 2026-12-09-thames-super-sewer-ecoli-doubts.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-09-thames-super-sewer-ecoli-doubts.md
+
+--- Story 5/5: A resurgence for the soap that grows on trees ---
+Gemini status: 200
+Error on story 5: Unterminated string starting at: line 1 column 113 (char 112)
 
 Done! All 5 stories processed.
