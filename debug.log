@@ -1,41 +1,41 @@
-Date: 2026-12-09
+Date: 2026-12-12
 Fetching news...
-Topic: science | Stories found: 5
+Topic: technology | Stories found: 5
 
---- Story 1/5: Elephant grave offers rare glimpse into life of early humans ---
+--- Story 1/5: Ryanair reports data breach, affecting half a million passengers ---
 Gemini status: 200
-Title: Uncovering Ancient History: What a Giant Elephant Teaches Us About Early Humans
-Slug: elephant-grave-early-humans
-Pushing draft: 2026-12-09-elephant-grave-early-humans.md
+Title: Another Day, Another Data Breach: What the Ryanair and Gumtree Hacks Mean for You
+Slug: ryanair-gumtree-data-breach-december-2026
+Pushing draft: 2026-12-12-ryanair-gumtree-data-breach-december-2026.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-09-elephant-grave-early-humans.md
+GitHub push failed for: 2026-12-12-ryanair-gumtree-data-breach-december-2026.md
 
---- Story 2/5: Tiny footprints lead to new nests of the elusive dormouse ---
+--- Story 2/5: Jensen Huang was unsure if he had security clearance. How is that possible? ---
 Gemini status: 200
-Title: Tiny Footprints Lead to the Discovery of Elusive Gower Dormice
-Slug: tiny-footprints-lead-to-new-nests-of-the-elusive-dormouse
-Pushing draft: 2026-12-09-tiny-footprints-lead-to-new-nests-of-the-elusive-dormouse.md
+Title: Jensen Huang is Not Sure About His Security Clearance: How Is That Possible?
+Slug: jensen-huang-security-clearance-nvidia
+Pushing draft: 2026-12-12-jensen-huang-security-clearance-nvidia.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-09-tiny-footprints-lead-to-new-nests-of-the-elusive-dormouse.md
+GitHub push failed for: 2026-12-12-jensen-huang-security-clearance-nvidia.md
 
---- Story 3/5: Scotland's climate risk outpacing preparedness, advisors warn ---
+--- Story 3/5: Harry, Meghan and ex-PMs' passports appear to have been exposed in breach ---
 Gemini status: 200
-Title: Scotland is Falling Behind in the Race Against Climate Change
-Slug: scotland-climate-risk-outpacing-preparedness
-Pushing draft: 2026-12-09-scotland-climate-risk-outpacing-preparedness.md
+Title: Millions of Passports Exposed in Massive Global Immigration Data Breach
+Slug: millions-of-passports-exposed-in-massive-global-immigration-data-breach
+Pushing draft: 2026-12-12-millions-of-passports-exposed-in-massive-global-immigration-data-breach.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-09-scotland-climate-risk-outpacing-preparedness.md
+GitHub push failed for: 2026-12-12-millions-of-passports-exposed-in-massive-global-immigration-data-breach.md
 
---- Story 4/5: E.coli levels cast doubt on River Thames super sewer's clean-up claims ---
+--- Story 4/5: Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems ---
 Gemini status: 200
-Title: Can We Really Swim in the Thames Yet?
-Slug: thames-super-sewer-ecoli-doubts
-Pushing draft: 2026-12-09-thames-super-sewer-ecoli-doubts.md
+Title: The Ethical Hacker Playing Catch-Up in the Age of AI
+Slug: ethical-hacker-ai-cyber-security
+Pushing draft: 2026-12-12-ethical-hacker-ai-cyber-security.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-09-thames-super-sewer-ecoli-doubts.md
+GitHub push failed for: 2026-12-12-ethical-hacker-ai-cyber-security.md
 
---- Story 5/5: A resurgence for the soap that grows on trees ---
+--- Story 5/5: Acorn Computers co-founder Chris Curry dies aged 80 ---
 Gemini status: 200
-Error on story 5: Unterminated string starting at: line 1 column 113 (char 112)
+Error on story 5: Unterminated string starting at: line 1 column 149 (char 148)
 
 Done! All 5 stories processed.
