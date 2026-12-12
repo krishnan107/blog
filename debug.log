@@ -2,13 +2,13 @@ Date: 2026-12-12
 Fetching news...
 Topic: technology | Stories found: 5
 
---- Story 1/5: Ryanair reports data breach, affecting half a million passengers ---
+--- Story 1/5: Ryanair and Jet2 hit by data breach on 575,000 passengers ---
 Gemini status: 200
-Title: Another Day, Another Data Breach: What the Ryanair and Gumtree Hacks Mean for You
-Slug: ryanair-gumtree-data-breach-december-2026
-Pushing draft: 2026-12-12-ryanair-gumtree-data-breach-december-2026.md
+Title: Holiday Plans Shaken: Ryanair and Jet2 Hit by Massive Data Breach
+Slug: ryanair-and-jet2-hit-by-data- breach
+Pushing draft: 2026-12-12-ryanair-and-jet2-hit-by-data- breach.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-12-ryanair-gumtree-data-breach-december-2026.md
+GitHub push failed for: 2026-12-12-ryanair-and-jet2-hit-by-data- breach.md
 
 --- Story 2/5: Jensen Huang was unsure if he had security clearance. How is that possible? ---
 Gemini status: 200
@@ -28,14 +28,18 @@ GitHub push failed for: 2026-12-12-millions-of-passports-exposed-in-massive-glob
 
 --- Story 4/5: Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems ---
 Gemini status: 200
-Title: The Ethical Hacker Playing Catch-Up in the Age of AI
-Slug: ethical-hacker-ai-cyber-security
-Pushing draft: 2026-12-12-ethical-hacker-ai-cyber-security.md
+Title: Meet the Hacker Who Breaks Into the World's Digital Doors
+Slug: meet-the-hacker-who-breaks-into-the-worlds-digital-doors
+Pushing draft: 2026-12-12-meet-the-hacker-who-breaks-into-the-worlds-digital-doors.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-12-ethical-hacker-ai-cyber-security.md
+GitHub push failed for: 2026-12-12-meet-the-hacker-who-breaks-into-the-worlds-digital-doors.md
 
 --- Story 5/5: Acorn Computers co-founder Chris Curry dies aged 80 ---
 Gemini status: 200
-Error on story 5: Unterminated string starting at: line 1 column 149 (char 148)
+Title: Remembering Chris Curry: The Man Who Brought Computers to the British Classroom
+Slug: remembering-chris-curry-acorn-computers
+Pushing draft: 2026-12-12-remembering-chris-curry-acorn-computers.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-12-remembering-chris-curry-acorn-computers.md
 
 Done! All 5 stories processed.
