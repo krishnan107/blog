@@ -1,45 +1,41 @@
-Date: 2026-12-15
+Date: 2026-12-16
 Fetching news...
-Topic: technology | Stories found: 5
+Topic: science | Stories found: 5
 
---- Story 1/5: Will the Nvidia scandal help rival chip makers? ---
+--- Story 1/5: Europe votes to develop independent astronaut programme ---
 Gemini status: 200
-Title: Will the Nvidia Scandal Open the Door for Rival Chip Makers?
-Slug: will-the-nvidia-scandal-help-rival-chip-makers
-Pushing draft: 2026-12-15-will-the-nvidia-scandal-help-rival-chip-makers.md
+Title: Europe Takes a Giant Leap Toward Space Independence
+Slug: europe-takes-giant-leap-toward-space-independence
+Pushing draft: 2026-12-16-europe-takes-giant-leap-toward-space-independence.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-15-will-the-nvidia-scandal-help-rival-chip-makers.md
+GitHub push failed for: 2026-12-16-europe-takes-giant-leap-toward-space-independence.md
 
---- Story 2/5: UK must build more data centres to support AI, says ex-PM Blair ---
+--- Story 2/5: Ursid meteor shower to light up the night sky this week ---
 Gemini status: 200
-Title: Tony Blair Says the UK Needs More Data Centres for AI
-Slug: uk-data-centres-ai-tony-blair
-Pushing draft: 2026-12-15-uk-data-centres-ai-tony-blair.md
+Title: Catch the Ursid Meteor Shower This Week
+Slug: ursid-meteor-shower-december-2026
+Pushing draft: 2026-12-16-ursid-meteor-shower-december-2026.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-15-uk-data-centres-ai-tony-blair.md
+GitHub push failed for: 2026-12-16-ursid-meteor-shower-december-2026.md
 
---- Story 3/5: Meta resolves outage after Instagram, Facebook and WhatsApp go down ---
+--- Story 3/5: Net zero plan shows 'scale of the challenge' for Wales, says first minister ---
 Gemini status: 200
-Title: The Day the Scrolling Stopped: Meta Outage Shakes the Web
-Slug: meta-outage-december-2026
-Pushing draft: 2026-12-15-meta-outage-december-2026.md
+Title: Can Wales Actually Hit Net Zero? The First Minister Sounds the Alarm
+Slug: wales-net-zero-plan-challenge
+Pushing draft: 2026-12-16-wales-net-zero-plan-challenge.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-15-meta-outage-december-2026.md
+GitHub push failed for: 2026-12-16-wales-net-zero-plan-challenge.md
 
---- Story 4/5: Anthropic boss says 'we don't know how' AI models work ---
+--- Story 4/5: Water firms to cut bills by £209m over poor performance, Ofwat says ---
 Gemini status: 200
-Title: We Are Growing AI, Not Building It
-Slug: we-are-growing-ai-not-building-it
-Pushing draft: 2026-12-15-we-are-growing-ai-not-building-it.md
+Title: Water Bills are Finally Dropping: Ofwat Slaps Companies with £209m in Penalties
+Slug: water-bills-drop-ofwat-penalties-december-2026
+Pushing draft: 2026-12-16-water-bills-drop-ofwat-penalties-december-2026.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-15-we-are-growing-ai-not-building-it.md
+GitHub push failed for: 2026-12-16-water-bills-drop-ofwat-penalties-december-2026.md
 
---- Story 5/5: Should India's bank customers be worried about their money? ---
+--- Story 5/5: 'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94 ---
 Gemini status: 200
-Title: Is Your Money Safe in Indian Banks? Here is What You Need to Know
-Slug: is-your-money-safe-in-indian-banks
-Pushing draft: 2026-12-15-is-your-money-safe-in-indian-banks.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-15-is-your-money-safe-in-indian-banks.md
+Error on story 5: Unterminated string starting at: line 2 column 12 (char 13)
 
 Done! All 5 stories processed.
