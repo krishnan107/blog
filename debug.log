@@ -1,45 +1,25 @@
-Date: 2026-12-20
+Date: 2026-12-22
 Fetching news...
-Topic: science | Stories found: 5
+Topic: technology | Stories found: 5
 
---- Story 1/5: Discovering birdsong's secret language during my painful year ---
+--- Story 1/5: Major Xbox outage stops some gamers from logging in and playing games ---
 Gemini status: 200
-Title: Finding Peace in the Trees: How Birdsong Healed My Hardest Year
-Slug: finding-peace-in-the-trees-birdsong-healing
-Pushing draft: 2026-12-20-finding-peace-in-the-trees-birdsong-healing.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-20-finding-peace-in-the-trees-birdsong-healing.md
+Error on story 1: Unterminated string starting at: line 1 column 96 (char 95)
 
---- Story 2/5: Wales' longest drought in 20 years comes to an end ---
+--- Story 2/5: FTC sues Roblox and its CEO for 'empty promises' over child safety claims ---
 Gemini status: 200
-Title: Wales Finally Bids Farewell to Its Longest Drought in 20 Years
-Slug: wales-longest-drought-in-20-years-comes-to-end
-Pushing draft: 2026-12-20-wales-longest-drought-in-20-years-comes-to-end.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-20-wales-longest-drought-in-20-years-comes-to-end.md
+Error on story 2: Unterminated string starting at: line 1 column 123 (char 122)
 
---- Story 3/5: At least 21 killed by mudslide in Peruvian Andes ---
+--- Story 3/5: US passes bill to ban prediction market bets on death and war ---
 Gemini status: 200
-Title: Tragedy in the Peruvian Andes: El Nino Unleashes Deadly Mudslide
-Slug: tragedy-in-peruvian-andes-el-nino-mudslide
-Pushing draft: 2026-12-20-tragedy-in-peruvian-andes-el-nino-mudslide.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-20-tragedy-in-peruvian-andes-el-nino-mudslide.md
+Error on story 3: Unterminated string starting at: line 1 column 124 (char 123)
 
---- Story 4/5: Eight people die as floods hit Tanzania's main city ---
+--- Story 4/5: OpenAI shuts down AI model after it created virtual world for 'wedding' ---
 Gemini status: 200
-Title: Tragic Floods Devastate Tanzania As More Rain Looms
-Slug: tragic-floods-devastate-tanzania-as-more-rain-looms
-Pushing draft: 2026-12-20-tragic-floods-devastate-tanzania-as-more-rain-looms.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-20-tragic-floods-devastate-tanzania-as-more-rain-looms.md
+Error on story 4: Unterminated string starting at: line 1 column 132 (char 131)
 
---- Story 5/5: Ursid meteor shower to light up the night sky this week ---
+--- Story 5/5: Microsoft boss calls out 'ever-increasing tax' created by new AI models ---
 Gemini status: 200
-Title: Catch the Ursid Meteor Shower This Week: Your Ultimate Viewing Guide
-Slug: ursid-meteor-shower-viewing-guide-2026
-Pushing draft: 2026-12-20-ursid-meteor-shower-viewing-guide-2026.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-20-ursid-meteor-shower-viewing-guide-2026.md
+Error on story 5: Unterminated string starting at: line 1 column 126 (char 125)
 
 Done! All 5 stories processed.
