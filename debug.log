@@ -1,25 +1,45 @@
-Date: 2026-12-22
+Date: 2026-12-24
 Fetching news...
-Topic: technology | Stories found: 5
+Topic: sports | Stories found: 5
 
---- Story 1/5: Major Xbox outage stops some gamers from logging in and playing games ---
+--- Story 1/5: Barry to remain with England as Ipswich move off ---
 Gemini status: 200
-Error on story 1: Unterminated string starting at: line 1 column 96 (char 95)
+Title: Anthony Barry Stays Put: What England's Coaching Stability Means for 2026
+Slug: anthony-barry-stays-put-england-coaching-stability
+Pushing draft: 2026-12-24-anthony-barry-stays-put-england-coaching-stability.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-24-anthony-barry-stays-put-england-coaching-stability.md
 
---- Story 2/5: FTC sues Roblox and its CEO for 'empty promises' over child safety claims ---
+--- Story 2/5: How England might reshuffle with Tribe 'in isolation' after illness ---
 Gemini status: 200
-Error on story 2: Unterminated string starting at: line 1 column 123 (char 122)
+Title: England Sweating on Asa Tribe Ahead of Boxing Day Blockbuster
+Slug: england-sweating-on-asa-tribe-ahead-of-boxing-day-blockbuster
+Pushing draft: 2026-12-24-england-sweating-on-asa-tribe-ahead-of-boxing-day-blockbuster.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-24-england-sweating-on-asa-tribe-ahead-of-boxing-day-blockbuster.md
 
---- Story 3/5: US passes bill to ban prediction market bets on death and war ---
+--- Story 3/5: 'In the dark ages' - or is rugby finally letting stars shine? ---
 Gemini status: 200
-Error on story 3: Unterminated string starting at: line 1 column 124 (char 123)
+Title: Rugby Stars and the Spotlight
+Slug: rugby-stars-and-the-spotlight
+Pushing draft: 2026-12-24-rugby-stars-and-the-spotlight.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-24-rugby-stars-and-the-spotlight.md
 
---- Story 4/5: OpenAI shuts down AI model after it created virtual world for 'wedding' ---
+--- Story 4/5: Norwich name Tomasson head coach in Clement's absence ---
 Gemini status: 200
-Error on story 4: Unterminated string starting at: line 1 column 132 (char 131)
+Title: Norwich City Welcomes Jon Dahl Tomasson as Head Coach in Bold Move
+Slug: norwich-name-tomasson-head-coach-clements-absence
+Pushing draft: 2026-12-24-norwich-name-tomasson-head-coach-clements-absence.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-24-norwich-name-tomasson-head-coach-clements-absence.md
 
---- Story 5/5: Microsoft boss calls out 'ever-increasing tax' created by new AI models ---
+--- Story 5/5: Sutton's predictions v Everything Everything drummer Michael Spearman ---
 Gemini status: 200
-Error on story 5: Unterminated string starting at: line 1 column 126 (char 125)
+Title: Chris Sutton Battles an Indie Drummer and AI in Christmas Eve Premier League Predictions
+Slug: sutton-predictions-michael-spearman-december-2026
+Pushing draft: 2026-12-24-sutton-predictions-michael-spearman-december-2026.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-24-sutton-predictions-michael-spearman-december-2026.md
 
 Done! All 5 stories processed.
