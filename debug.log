@@ -1,45 +1,33 @@
-Date: 2026-12-24
+Date: 2026-12-25
 Fetching news...
-Topic: sports | Stories found: 5
+Topic: world | Stories found: 5
 
---- Story 1/5: Barry to remain with England as Ipswich move off ---
+--- Story 1/5: Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it ---
 Gemini status: 200
-Title: Anthony Barry Stays Put: What England's Coaching Stability Means for 2026
-Slug: anthony-barry-stays-put-england-coaching-stability
-Pushing draft: 2026-12-24-anthony-barry-stays-put-england-coaching-stability.md
+Title: A Fragile Holiday Calm: The State of the Russia-Ukraine Christmas Truce
+Slug: russia-ukraine-christmas-truce-2026
+Pushing draft: 2026-12-25-russia-ukraine-christmas-truce-2026.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-24-anthony-barry-stays-put-england-coaching-stability.md
+GitHub push failed for: 2026-12-25-russia-ukraine-christmas-truce-2026.md
 
---- Story 2/5: How England might reshuffle with Tribe 'in isolation' after illness ---
+--- Story 2/5: 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins ---
 Gemini status: 200
-Title: England Sweating on Asa Tribe Ahead of Boxing Day Blockbuster
-Slug: england-sweating-on-asa-tribe-ahead-of-boxing-day-blockbuster
-Pushing draft: 2026-12-24-england-sweating-on-asa-tribe-ahead-of-boxing-day-blockbuster.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-24-england-sweating-on-asa-tribe-ahead-of-boxing-day-blockbuster.md
+Error on story 2: Unterminated string starting at: line 1 column 10 (char 9)
 
---- Story 3/5: 'In the dark ages' - or is rugby finally letting stars shine? ---
+--- Story 3/5: China warns of global economic chaos over US chip law ---
 Gemini status: 200
-Title: Rugby Stars and the Spotlight
-Slug: rugby-stars-and-the-spotlight
-Pushing draft: 2026-12-24-rugby-stars-and-the-spotlight.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-24-rugby-stars-and-the-spotlight.md
+Error on story 3: Unterminated string starting at: line 3 column 11 (char 73)
 
---- Story 4/5: Norwich name Tomasson head coach in Clement's absence ---
+--- Story 4/5: US storms leave over 200,000 without power and travel disrupted on Christmas Day ---
 Gemini status: 200
-Title: Norwich City Welcomes Jon Dahl Tomasson as Head Coach in Bold Move
-Slug: norwich-name-tomasson-head-coach-clements-absence
-Pushing draft: 2026-12-24-norwich-name-tomasson-head-coach-clements-absence.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-24-norwich-name-tomasson-head-coach-clements-absence.md
+Error on story 4: Unterminated string starting at: line 1 column 140 (char 139)
 
---- Story 5/5: Sutton's predictions v Everything Everything drummer Michael Spearman ---
+--- Story 5/5: Demand for cash jumps in Canada after cyber-attack warning ---
 Gemini status: 200
-Title: Chris Sutton Battles an Indie Drummer and AI in Christmas Eve Premier League Predictions
-Slug: sutton-predictions-michael-spearman-december-2026
-Pushing draft: 2026-12-24-sutton-predictions-michael-spearman-december-2026.md
+Title: Why Canadians Are Suddenly Rushing to ATMs
+Slug: why-canadians-are-suddenly-rushing-to-atms
+Pushing draft: 2026-12-25-why-canadians-are-suddenly-rushing-to-atms.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-24-sutton-predictions-michael-spearman-december-2026.md
+GitHub push failed for: 2026-12-25-why-canadians-are-suddenly-rushing-to-atms.md
 
 Done! All 5 stories processed.
