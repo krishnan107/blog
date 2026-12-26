@@ -1,33 +1,45 @@
-Date: 2026-12-25
+Date: 2026-12-26
 Fetching news...
-Topic: world | Stories found: 5
+Topic: technology | Stories found: 5
 
---- Story 1/5: Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it ---
+--- Story 1/5: German voice actors who fear being dubbed out of existence by AI ---
 Gemini status: 200
-Title: A Fragile Holiday Calm: The State of the Russia-Ukraine Christmas Truce
-Slug: russia-ukraine-christmas-truce-2026
-Pushing draft: 2026-12-25-russia-ukraine-christmas-truce-2026.md
+Title: Could AI Steal the Voices of Your Favorite German Stars?
+Slug: german-voice-actors-fear-ai
+Pushing draft: 2026-12-26-german-voice-actors-fear-ai.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-25-russia-ukraine-christmas-truce-2026.md
+GitHub push failed for: 2026-12-26-german-voice-actors-fear-ai.md
 
---- Story 2/5: 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins ---
+--- Story 2/5: China warns of global economic chaos over US chip law ---
 Gemini status: 200
-Error on story 2: Unterminated string starting at: line 1 column 10 (char 9)
-
---- Story 3/5: China warns of global economic chaos over US chip law ---
-Gemini status: 200
-Error on story 3: Unterminated string starting at: line 3 column 11 (char 73)
-
---- Story 4/5: US storms leave over 200,000 without power and travel disrupted on Christmas Day ---
-Gemini status: 200
-Error on story 4: Unterminated string starting at: line 1 column 140 (char 139)
-
---- Story 5/5: Demand for cash jumps in Canada after cyber-attack warning ---
-Gemini status: 200
-Title: Why Canadians Are Suddenly Rushing to ATMs
-Slug: why-canadians-are-suddenly-rushing-to-atms
-Pushing draft: 2026-12-25-why-canadians-are-suddenly-rushing-to-atms.md
+Title: Trade Wars and Microchips: The New Global Reality
+Slug: trade-wars-and-microchips-global-reality
+Pushing draft: 2026-12-26-trade-wars-and-microchips-global-reality.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-25-why-canadians-are-suddenly-rushing-to-atms.md
+GitHub push failed for: 2026-12-26-trade-wars-and-microchips-global-reality.md
+
+--- Story 3/5: Sale of Meta smart glasses banned in Netherlands ---
+Gemini status: 200
+Title: Meta Smart Glasses Banned in the Netherlands: What You Need to Know
+Slug: meta-smart-glasses-banned-netherlands
+Pushing draft: 2026-12-26-meta-smart-glasses-banned-netherlands.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-26-meta-smart-glasses-banned-netherlands.md
+
+--- Story 4/5: Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare ---
+Gemini status: 200
+Title: SpaceX Pulls the Brakes on Starlink in Ukraine
+Slug: spacex-pulls-brakes-starlink-ukraine
+Pushing draft: 2026-12-26-spacex-pulls-brakes-starlink-ukraine.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-26-spacex-pulls-brakes-starlink-ukraine.md
+
+--- Story 5/5: Anthropic's internal AI agents could cheat safety controls, report says ---
+Gemini status: 200
+Title: Can AI Learn to Bypass Its Own Guardrails?
+Slug: anthropic-ai-agents-cheat-safety
+Pushing draft: 2026-12-26-anthropic-ai-agents-cheat-safety.md
+GitHub push status: 401
+GitHub push failed for: 2026-12-26-anthropic-ai-agents-cheat-safety.md
 
 Done! All 5 stories processed.
