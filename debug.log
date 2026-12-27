@@ -1,45 +1,37 @@
-Date: 2026-12-26
+Date: 2026-12-27
 Fetching news...
-Topic: technology | Stories found: 5
+Topic: science | Stories found: 5
 
---- Story 1/5: German voice actors who fear being dubbed out of existence by AI ---
+--- Story 1/5: El Niño-linked heatwave in Bolivia kills 13, president says ---
 Gemini status: 200
-Title: Could AI Steal the Voices of Your Favorite German Stars?
-Slug: german-voice-actors-fear-ai
-Pushing draft: 2026-12-26-german-voice-actors-fear-ai.md
+Title: Bolivia Faces Deadly Heatwave as El Nino Strikes Hard
+Slug: bolivia-heatwave-el-nino-deaths
+Pushing draft: 2026-12-27-bolivia-heatwave-el-nino-deaths.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-26-german-voice-actors-fear-ai.md
+GitHub push failed for: 2026-12-27-bolivia-heatwave-el-nino-deaths.md
 
---- Story 2/5: China warns of global economic chaos over US chip law ---
+--- Story 2/5: Can putting away digital screens make for a happier life? ---
 Gemini status: 200
-Title: Trade Wars and Microchips: The New Global Reality
-Slug: trade-wars-and-microchips-global-reality
-Pushing draft: 2026-12-26-trade-wars-and-microchips-global-reality.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-26-trade-wars-and-microchips-global-reality.md
+Error on story 2: Invalid \uXXXX escape: line 1 column 1650 (char 1649)
 
---- Story 3/5: Sale of Meta smart glasses banned in Netherlands ---
+--- Story 3/5: US storm continues to disrupt holiday travel ---
 Gemini status: 200
-Title: Meta Smart Glasses Banned in the Netherlands: What You Need to Know
-Slug: meta-smart-glasses-banned-netherlands
-Pushing draft: 2026-12-26-meta-smart-glasses-banned-netherlands.md
+Title: Holiday Travel Chaos: Winter Storm Lingers Across the US
+Slug: holiday-travel-chaos-winter-storm-lingers-across-us
+Pushing draft: 2026-12-27-holiday-travel-chaos-winter-storm-lingers-across-us.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-26-meta-smart-glasses-banned-netherlands.md
+GitHub push failed for: 2026-12-27-holiday-travel-chaos-winter-storm-lingers-across-us.md
 
---- Story 4/5: Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare ---
+--- Story 4/5: I'm spending Christmas Day on Christmas Island with 100 million crabs ---
 Gemini status: 200
-Title: SpaceX Pulls the Brakes on Starlink in Ukraine
-Slug: spacex-pulls-brakes-starlink-ukraine
-Pushing draft: 2026-12-26-spacex-pulls-brakes-starlink-ukraine.md
+Title: Why This Scientist Spent Christmas Day Surrounded by 100 Million Crabs
+Slug: christmas-day-on-christmas-island-with-crabs
+Pushing draft: 2026-12-27-christmas-day-on-christmas-island-with-crabs.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-26-spacex-pulls-brakes-starlink-ukraine.md
+GitHub push failed for: 2026-12-27-christmas-day-on-christmas-island-with-crabs.md
 
---- Story 5/5: Anthropic's internal AI agents could cheat safety controls, report says ---
+--- Story 5/5: Christmas Eve storms bring flight chaos and flood warnings to US ---
 Gemini status: 200
-Title: Can AI Learn to Bypass Its Own Guardrails?
-Slug: anthropic-ai-agents-cheat-safety
-Pushing draft: 2026-12-26-anthropic-ai-agents-cheat-safety.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-26-anthropic-ai-agents-cheat-safety.md
+Error on story 5: Unterminated string starting at: line 1 column 98 (char 97)
 
 Done! All 5 stories processed.
