@@ -1,37 +1,33 @@
-Date: 2026-12-27
+Date: 2026-12-29
 Fetching news...
-Topic: science | Stories found: 5
+Topic: technology | Stories found: 5
 
---- Story 1/5: El Niño-linked heatwave in Bolivia kills 13, president says ---
+--- Story 1/5: VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027 ---
 Gemini status: 200
-Title: Bolivia Faces Deadly Heatwave as El Nino Strikes Hard
-Slug: bolivia-heatwave-el-nino-deaths
-Pushing draft: 2026-12-27-bolivia-heatwave-el-nino-deaths.md
+Error on story 1: Unterminated string starting at: line 1 column 97 (char 96)
+
+--- Story 2/5: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal ---
+Gemini status: 200
+Title: Singapore Drops the Hammer on Megaspeed in Epic Nvidia Scandal
+Slug: singapore-charges-megaspeed-nvidia-scandal
+Pushing draft: 2026-12-29-singapore-charges-megaspeed-nvidia-scandal.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-27-bolivia-heatwave-el-nino-deaths.md
+GitHub push failed for: 2026-12-29-singapore-charges-megaspeed-nvidia-scandal.md
 
---- Story 2/5: Can putting away digital screens make for a happier life? ---
+--- Story 3/5: Indian courts have more than 50 million pending cases - can AI help? ---
 Gemini status: 200
-Error on story 2: Invalid \uXXXX escape: line 1 column 1650 (char 1649)
+Error on story 3: Unterminated string starting at: line 4 column 14 (char 153)
 
---- Story 3/5: US storm continues to disrupt holiday travel ---
+--- Story 4/5: German voice actors who fear being dubbed out of existence by AI ---
 Gemini status: 200
-Title: Holiday Travel Chaos: Winter Storm Lingers Across the US
-Slug: holiday-travel-chaos-winter-storm-lingers-across-us
-Pushing draft: 2026-12-27-holiday-travel-chaos-winter-storm-lingers-across-us.md
+Title: Could AI Steal the Voices of Germany?
+Slug: could-ai-steal-the-voices-of-germany
+Pushing draft: 2026-12-29-could-ai-steal-the-voices-of-germany.md
 GitHub push status: 401
-GitHub push failed for: 2026-12-27-holiday-travel-chaos-winter-storm-lingers-across-us.md
+GitHub push failed for: 2026-12-29-could-ai-steal-the-voices-of-germany.md
 
---- Story 4/5: I'm spending Christmas Day on Christmas Island with 100 million crabs ---
+--- Story 5/5: China warns of global economic chaos over US chip law ---
 Gemini status: 200
-Title: Why This Scientist Spent Christmas Day Surrounded by 100 Million Crabs
-Slug: christmas-day-on-christmas-island-with-crabs
-Pushing draft: 2026-12-27-christmas-day-on-christmas-island-with-crabs.md
-GitHub push status: 401
-GitHub push failed for: 2026-12-27-christmas-day-on-christmas-island-with-crabs.md
-
---- Story 5/5: Christmas Eve storms bring flight chaos and flood warnings to US ---
-Gemini status: 200
-Error on story 5: Unterminated string starting at: line 1 column 98 (char 97)
+Error on story 5: Unterminated string starting at: line 1 column 11 (char 10)
 
 Done! All 5 stories processed.
